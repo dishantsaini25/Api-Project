@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Translator App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #4c4c4c 0%, #222 35%, #111 100%);
+    color: #fff;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="nav-container">
+        <div class="logo">Mini Apps</div>
+        <nav>
+            <a href="index.html">Weather App</a>
+            <a href="movie.html">Movie App</a>
+            <a href="translate.html">Translate App</a>
+        </nav>
+    </div>
+</header>
+
+<section class="section" id="translate-section">
+    <div class="section-inner">
+        <h2 class="section-title">Text Translator</h2>
+
+        <div class="row">
+            <div class="field">
+                <label for="fromLang">From</label>
+                <select id="fromLang">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                </select>
+            </div>
+
+           <button id="swapBtn" type="button">
+    <i class="fa-solid fa-right-left"></i>
+</button>
+
+
+            <div class="field">
+                <label for="toLang">To</label>
+                <select id="toLang">
+                    <option value="hi">Hindi</option>
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="text-area-row">
+            <textarea id="inputText" placeholder="Enter Text"></textarea>
+            <textarea id="outputText" placeholder="Translation" readonly></textarea>
+        </div>
+
+        <div class="buttons-row">
+            <button id="translateBtn">Translate</button>
+            <span class="status" id="statusText"></span>
+        </div>
+    </div>
+</section>
+
+<script src="java/trans.js"></script>
+</body>
+</html>

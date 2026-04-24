@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Display App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+    <header>
+        <div class="nav-container">
+            <div class="logo">Mini Apps</div>
+            <nav>
+                <a href="index.html">Weather App</a>
+                <a href="movie.html">Movie App</a>
+                <a href="translate.html">Translate App</a>
+            </nav>
+        </div>
+    </header>
+    <section class="section" id="weather-section">
+        <div class="section-inner">
+            <h2 class="section-title">Weather App</h2>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter city name (e.g. Jaipur)">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="loading" id="loadingText">Loading weather...</div>
+
+            <div class="error" id="errorMsg"></div>
+
+            <div class="weather-card" id="weatherCard">
+                <div class="weather-icon" id="weatherIcon"></div>
+                <div class="temp" id="temperature">--°C</div>
+                <div class="city-name" id="cityName">--</div>
+                <div class="weather-desc" id="weatherDesc">--</div>
+                <div class="details">
+                    <div class="detail">
+                        <strong>Humidity</strong>
+                        <span id="humidity">--%</span>
+                    </div>
+                    <div class="detail">
+                        <strong>Wind</strong>
+                        <span id="windSpeed">-- m/s</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="java/script.js"></script>
+</body>
+</html>

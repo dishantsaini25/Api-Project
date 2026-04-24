@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TMDB Movie Search - Netflix Style</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/responsive.css">
+<style>
+  
+  body {
+    font-family: Arial, sans-serif;
+    background: #141414;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+    
+</style>
+</head>
+<body>
+  <header>
+  <div class="nav-container">
+    <div class="logo">Mini Apps</div>
+    <nav>
+      <a href="index.html">Weather App</a>
+      <a href="movie.html">Movie App</a>
+      <a href="translate.html">Translate App</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <!-- Header -->
+<!-- 1. hero banner add kra hua hai header me jo movies pr click hone pr change hoga aur slide bhi krega -->
+ <!--2.  search option  -->
+ <!-- 3. movie cards desctription  -->
+  <!-- 4. Load more  -->
+   <!-- 5. footer -->
+  <section id="hero">
+    <div id="hero-bg"></div>
+    <div id="hero-content">
+      <h2 id="hero-title"></h2>
+      <p id="hero-meta"></p>
+      <p id="hero-overview"></p>
+    </div>
+  </section>
+
+  <h1><i class="fa-solid fa-video"></i> TMDB Movie Search - Netflix Style</h1>
+
+  <form id="searchForm">
+    <input type="text" id="searchInput" placeholder="Search for movies..." />
+    <button type="submit" id="searchbtn">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      Search
+    </button>
+  </form>
+
+  <div id="moviesContainer"></div>
+  <button id="loadMoreBtn">Load More</button>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">Questions? Contact us.</div>
+    <div class="footer-links">
+      <a href="#">FAQ</a>
+      <a href="#">Help Center</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookie Preferences</a>
+      <a href="#">About TMDB</a>
+    </div>
+    <div class="footer-bottom">
+      This site uses The Movie Database (TMDB) API.
+    </div>
+  </div>
+</footer>
+
+
+<div id="movieModal">
+  <div id="movieModalContent">
+    <div id="movieModalHeader">
+      <div id="movieModalHeaderOverlay"></div>
+      <button id="movieModalClose">&times;</button>
+      <div id="movieModalTitle"></div>
+    </div>
+    <div id="movieModalBody"></div>
+  </div>
+</div>
+
+<script src="java/app.js"></script>
+
+</body>
+</html>
